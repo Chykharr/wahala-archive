@@ -1,0 +1,107 @@
+/* landing.css */
+
+/* 1. Basic Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+/* 2. Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #ff4d00; /* Wahala Orange */
+}
+
+.nav-buttons .btn-secondary {
+    text-decoration: none;
+    color: #555;
+    margin-right: 20px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: #ff4d00;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #e64500;
+}
+
+/* 3. Hero Section */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 100px 10%;
+    background: linear-gradient(180deg, #fffaf8 0%, #ffffff 100%);
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.hero h1 span {
+    color: #ff4d00;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 600px;
+    margin-bottom: 40px;
+}
+
+/* 4. Big Action Button */
+.btn-main {
+    background: #008080; /* Calm Teal */
+    color: white;
+    padding: 20px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    box-shadow: 0 10px 20px rgba(0, 128, 128, 0.2);
+    transition: transform 0.2s;
+}
+
+.btn-main:hover {
+    transform: translateY(-3px);
+    background: #006666;
+}
+
+.sub-text {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #999;
+}

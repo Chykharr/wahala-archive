@@ -1,0 +1,41 @@
+/* General Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background-color: #ffffff; color: #333; line-height: 1.6; }
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    border-bottom: 1px solid #eee;
+}
+.logo { font-size: 24px; font-weight: 800; color: #333; }
+.logo span { color: #ff4d00; } /* Wahala Orange */
+
+/* Buttons */
+.btn-primary { background: #ff4d00; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; }
+.btn-secondary { color: #555; margin-right: 20px; text-decoration: none; }
+.btn-main { 
+    display: inline-block;
+    background: #008080; /* Calm Teal */
+    color: white; 
+    padding: 18px 40px; 
+    border-radius: 8px; 
+    text-decoration: none; 
+    font-size: 18px; 
+    font-weight: bold;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 128, 128, 0.3);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 15%;
+    background: linear-gradient(180deg, #fff 0%, #f9f9f9 100%);
+}
+.hero h1 { font-size: 50px; margin-bottom: 20px; color: #222; }
+.hero h1 span { color: #ff4d00; }
+.hero p { font-size: 20px; color: #666; max-width: 700px; margin: 0 auto; }
+.sub-text { font-size: 14px; margin-top: 10px; color: #999; }
